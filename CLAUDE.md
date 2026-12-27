@@ -13,4 +13,4 @@ This is an agentic coding project for learning, not vibe coding. Sharan wants to
 
 - Offer options with a recommendation when there is a real choice. Let Sharan make the decision.
 - Work on a feature branch and open a pull request. Do not commit straight to `main`.
-- Do not commit or push unless Sharan asks.
+- Sharan makes the commits and pushes himself. Claude edits files and gives the exact commands to run, and does not commit or push.

@@ -7,6 +7,7 @@ For now we only build the home page. Everything else waits until it's done.
 - Give me options with a recommendation when there is a real choice.
 - Make small changes, one at a time, so I can review each one.
 - Use a branch per feature, then a pull request. Don't commit straight to main.
+- Sharan makes the commits and pushes himself. Claude edits files and gives the exact commands to run, and does not commit or push.
 
 ## Setup
 - Windows, Git Bash. Node comes from the conda env: `conda activate portfolio`.
