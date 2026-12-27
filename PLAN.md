@@ -1,6 +1,6 @@
-# Portfolio plan
+# Portfolio plan: home page first
 
-A developer portfolio, mainly for internship applications. The site should be a project in its own right, not only a list of projects.
+For now we only build the home page. Everything else waits until it's done.
 
 ## How to work with me
 - Before each change, say in simple words why we are making it and what part it plays in the site.
@@ -12,8 +12,16 @@ A developer portfolio, mainly for internship applications. The site should be a 
 - Windows, Git Bash. Node comes from the conda env: `conda activate portfolio`.
 - Stack: React with Next.js.
 
-## Steps
-1. **Setup:** GitHub repo, clone, generate the Next.js app, first commit and push.
-2. **Design and v1:** pick a real Next.js-friendly template or design (not a generic AI look). Sections: About, Experience (OnFinance AI internship, text-to-URL generator), Projects (placeholder), Contact/Resume.
-3. **Deploy:** compare GitHub Pages, Netlify, Vercel and Cloudflare Pages, then deploy automatically on every push. Set the Node version on the host. Custom domain is optional.
-4. **Make it a project:** brainstorm the big idea first (a terminal mode is only one candidate). Also consider GitHub Actions checks, Lighthouse scores, and adding the Upal project.
+## Home page steps
+1. **Branch:** `fresh-start`, made from `main`. Done.
+2. **Hello World:** replace the default Next.js page with a page that shows only the text "Hello World". No buttons.
+3. **Background:** add an animated background from React Bits (Letter Glitch, by David Haz). It reacts to the cursor. Credit the author in the code.
+   - Open choices: JavaScript with plain CSS (simplest, my recommendation to start) or TypeScript with Tailwind (the other variant on the same page).
+   - Copy the code by hand, or use the install command from the page.
+4. **Check:** run the site locally and look at it together before we keep anything.
+5. **Pull request:** open a PR from `fresh-start` into `main`.
+
+## Later (not part of the home page)
+- About, Experience, Projects and Contact sections.
+- Deploy automatically on every push.
+- The "big idea" that makes it a project in its own right.
