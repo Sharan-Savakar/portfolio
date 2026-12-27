@@ -2,6 +2,7 @@ import Image from "next/image";
 import styles from "./page.module.css";
 
 import LetterGlitch from "@/components/LetterGlitch";
+import Shuffle from "@/components/Shuffle";
 
 export default function Home() {
   return (
@@ -25,6 +26,40 @@ export default function Home() {
         intro
         lightMode={false}
       />
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "flex-start",
+          paddingLeft: "8vw",
+          zIndex: 1,
+        }}
+      >
+        <Shuffle
+          text="Sharan Savakar"
+          effect="slide"
+          shuffleDirection="right"
+          duration={1.05}
+          animationMode="evenodd"
+          shuffleTimes={1}
+          ease="power3.out"
+          stagger={0.03}
+          threshold={0.1}
+          triggerOnce={true}
+          triggerOnHover
+          hoverRadius={40}
+          motionBlur={false}
+          respectReducedMotion={true}
+          maxDelay={0}
+          scrambleCharset=""
+          loop={false}
+          loopDelay={0}
+          className="text-white"
+          style={{ fontSize: "3.75rem" }}
+        />
+      </div>
     </div>
   );
 }
