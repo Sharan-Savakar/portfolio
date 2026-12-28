@@ -94,7 +94,7 @@ export default function Home() {
 
       <section
         id="education"
-        className="flex min-h-screen flex-col items-center bg-black text-white"
+        className="flex flex-col items-center bg-black py-10 text-white"
       >
         <h2 className="font-display text-4xl underline underline-offset-8">Education</h2>
         <div style={{ padding: "2.5rem", alignSelf: "flex-start", width: "100%" }}>
@@ -113,6 +113,34 @@ export default function Home() {
             </div>
             <div className="flex-1">
               <p className="font-fira text-lg">Data Structures, Efficient Algorithms, Operating Systems, Computer Security, Database Systems, Information Devices and Systems, Programming Languages and Compilers, Artificial Intelligence</p>
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+
+      <section
+        id="experience"
+        className="flex flex-col items-center bg-black py-10 text-white"
+      >
+        <h2 className="font-display text-4xl underline underline-offset-8">Work Experience</h2>
+        <div style={{ padding: "2.5rem", alignSelf: "flex-start", width: "100%" }}>
+
+          <div style={{ display: "flex", alignItems: "center", gap: "2rem", paddingTop: "2.5rem", paddingRight: "2.5rem", paddingBottom: "2.5rem", paddingLeft: "5vw" }}>
+            <Image
+              src="/onfinance-ai-logo.png"
+              alt="OnFinance AI logo"
+              width={358}
+              height={64}
+              style={{ backgroundColor: "#d8d8d8", borderRadius: "12px" }}
+            />
+            <div>
+              <p className="font-fira text-3xl">AI Engineer</p>
+              <p className="font-fira text-lg text-[#C7C7C7]">[MAY 2026 - JULY 2026]</p>
+            </div>
+            <div className="flex-1">
+              <p className="font-fira text-lg">Built a text-to-UML generator. [Filler: describe your responsibilities, the tools you used and the results.]</p>
             </div>
           </div>
 
